@@ -1,4 +1,4 @@
-Howdy! The WooCommerce Wiki is where we place our **developer focused documentation** for **Dokan**. See the links on the right side of the page to navigate!
+Howdy! The Dokan Wiki is where we place our **developer focused documentation** for **Dokan**. See the links on the right side of the page to navigate!
 
 You may also be interested in referencing the following resources:
 
