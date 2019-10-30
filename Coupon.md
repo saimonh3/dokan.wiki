@@ -1,6 +1,3 @@
-# Coupon Calculation
-
-----
 ## Scenario (Admin Coupon Only)
 1. Discount 50%
 2. Admin commission 10%
