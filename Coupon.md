@@ -17,6 +17,6 @@
 ## Result
 ----
 1. Customer Pays: $40
-2. Vendor Earns: $36
+2. Vendor Earns: $40
 
 
